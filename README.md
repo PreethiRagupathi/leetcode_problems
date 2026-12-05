@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0239-sliding-window-maximum) |
 | [0485-max-consecutive-ones](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0485-max-consecutive-ones) |
 | [1470-shuffle-the-array](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1480-running-sum-of-1d-array) |
@@ -73,4 +74,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0148-sort-list) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0239-sliding-window-maximum) |
+## Sliding Window
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
