@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0148-sort-list) |
 | [0460-lfu-cache](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0460-lfu-cache) |
 ## Design
 |  |
@@ -56,4 +57,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0901-online-stock-span) |
+## Two Pointers
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0148-sort-list) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0148-sort-list) |
+## Sorting
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0148-sort-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
