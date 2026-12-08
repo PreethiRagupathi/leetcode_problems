@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0035-search-insert-position) |
+| [0118-pascals-triangle](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0118-pascals-triangle) |
 | [0239-sliding-window-maximum](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0239-sliding-window-maximum) |
 | [0485-max-consecutive-ones](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0485-max-consecutive-ones) |
 | [1470-shuffle-the-array](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1470-shuffle-the-array) |
@@ -122,4 +123,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0118-pascals-triangle](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0118-pascals-triangle) |
 <!---LeetCode Topics End-->
