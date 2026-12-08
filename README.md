@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0485-max-consecutive-ones) |
 | [1470-shuffle-the-array](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1672-richest-customer-wealth) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -133,4 +134,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
