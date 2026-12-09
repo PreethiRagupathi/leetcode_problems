@@ -1,7 +1,7 @@
 class ParkingSystem {
     int[] spots;
     public ParkingSystem(int big, int medium, int small) {
-        spots=new int[]{big,medium,small};
+        this.spots=new int[]{big,medium,small};
     }
     
     public boolean addCar(int carType) {
