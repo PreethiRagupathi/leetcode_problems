@@ -1,5 +1,5 @@
 class ParkingSystem {
-    public int[] spots;
+    int[] spots;
     public ParkingSystem(int big, int medium, int small) {
         spots=new int[]{big,medium,small};
     }
