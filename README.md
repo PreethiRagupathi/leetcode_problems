@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0460-lfu-cache](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0460-lfu-cache) |
 | [0901-online-stock-span](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0901-online-stock-span) |
+| [1603-design-parking-system](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1603-design-parking-system) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -153,5 +154,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0412-fizz-buzz) |
+| [1603-design-parking-system](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1603-design-parking-system) |
 | [1929-concatenation-of-array](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1929-concatenation-of-array) |
+## Counting
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
