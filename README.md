@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0239-sliding-window-maximum) |
 | [0485-max-consecutive-ones](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0485-max-consecutive-ones) |
 | [0705-design-hashset](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0706-design-hashmap) |
 | [1470-shuffle-the-array](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1672-richest-customer-wealth) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0242-valid-anagram) |
 | [0460-lfu-cache](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0460-lfu-cache) |
 | [0705-design-hashset](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0706-design-hashmap) |
 ## Linked List
 |  |
 | ------- |
@@ -54,12 +56,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0460-lfu-cache](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0460-lfu-cache) |
 | [0705-design-hashset](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0706-design-hashmap) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Design
 |  |
 | ------- |
 | [0460-lfu-cache](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0460-lfu-cache) |
 | [0705-design-hashset](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0706-design-hashmap) |
 | [0901-online-stock-span](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0901-online-stock-span) |
 | [1603-design-parking-system](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1603-design-parking-system) |
 ## Doubly-Linked List
@@ -178,4 +182,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
