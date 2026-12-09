@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0066-plus-one) |
 | [0118-pascals-triangle](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0118-pascals-triangle) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0344-reverse-string) |
@@ -164,4 +166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1603-design-parking-system](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1603-design-parking-system) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
