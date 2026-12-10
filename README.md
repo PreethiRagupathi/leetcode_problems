@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0118-pascals-triangle) |
 | [0239-sliding-window-maximum](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0239-sliding-window-maximum) |
+| [0303-range-sum-query-immutable](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0303-range-sum-query-immutable) |
 | [0485-max-consecutive-ones](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0485-max-consecutive-ones) |
 | [0705-design-hashset](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0706-design-hashmap) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0303-range-sum-query-immutable) |
 | [0460-lfu-cache](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0460-lfu-cache) |
 | [0705-design-hashset](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0706-design-hashmap) |
