@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0460-lfu-cache](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0460-lfu-cache) |
 | [0705-design-hashset](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0707-design-linked-list) |
 | [1472-design-browser-history](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1472-design-browser-history) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Design
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0460-lfu-cache](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0460-lfu-cache) |
 | [0705-design-hashset](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0707-design-linked-list) |
 | [0901-online-stock-span](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0901-online-stock-span) |
 | [1472-design-browser-history](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1472-design-browser-history) |
 | [1603-design-parking-system](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1603-design-parking-system) |
