@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0069-sqrtx) |
 | [0098-validate-binary-search-tree](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0098-validate-binary-search-tree) |
 | [0278-first-bad-version](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0278-first-bad-version) |
 ## Binary Tree
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0069-sqrtx) |
 | [0412-fizz-buzz](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -203,4 +205,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0705-design-hashset](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0706-design-hashmap) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
