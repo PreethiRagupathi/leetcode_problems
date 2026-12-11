@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0460-lfu-cache](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0460-lfu-cache) |
 | [0705-design-hashset](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0706-design-hashmap) |
+| [0771-jewels-and-stones](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0771-jewels-and-stones) |
 | [1656-design-an-ordered-stream](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1656-design-an-ordered-stream) |
 ## Linked List
 |  |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0412-fizz-buzz) |
+| [0771-jewels-and-stones](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0771-jewels-and-stones) |
 ## Simulation
 |  |
 | ------- |
