@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0202-happy-number) |
+| [0205-isomorphic-strings](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0242-valid-anagram) |
 | [0460-lfu-cache](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0460-lfu-cache) |
 | [0705-design-hashset](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0705-design-hashset) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0008-string-to-integer-atoi) |
 | [0014-longest-common-prefix](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0125-valid-palindrome) |
+| [0205-isomorphic-strings](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0412-fizz-buzz) |
