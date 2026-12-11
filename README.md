@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0383-ransom-note) |
 | [0460-lfu-cache](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0460-lfu-cache) |
 | [0705-design-hashset](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0706-design-hashmap) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0771-jewels-and-stones) |
 ## Simulation
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0383-ransom-note) |
 | [1603-design-parking-system](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1603-design-parking-system) |
 ## Trie
 |  |
