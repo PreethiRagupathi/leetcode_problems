@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0242-valid-anagram) |
 | [0460-lfu-cache](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0460-lfu-cache) |
 | [0705-design-hashset](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0705-design-hashset) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0141-linked-list-cycle) |
 | [0148-sort-list](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0344-reverse-string) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Divide and Conquer
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0202-happy-number) |
 ## Interactive
 |  |
 | ------- |
@@ -166,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0069-sqrtx) |
+| [0202-happy-number](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PreethiRagupathi/leetcode_problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
